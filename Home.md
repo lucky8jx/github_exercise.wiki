@@ -1,1 +1,1 @@
-粗略翻译<jQuery Cookbook>
+粗略翻译> jQuery Cookbook
