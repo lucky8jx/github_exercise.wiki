@@ -1,1 +1,1 @@
-Welcome to the github_exercise wiki!
+粗略翻译<jQuery Cookbook>
